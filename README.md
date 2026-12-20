@@ -1,94 +1,86 @@
-<!-- ================= BLEACH x DEVELOPER PROFILE | adithdev-glitch ================= -->
 <div align="center">
 
-<img src="assets/banner.svg" width="900" alt="Welcome to my world. Adith TP, Full Stack Developer, MERN Stack Enthusiast, Software Trainer">
+<img src="assets/anime-hero.svg" width="900" alt="Heyy! Adith TP, Full Stack Developer, MERN Stack Developer, Software Trainer">
 
-<img src="assets/typing.svg" width="900" alt="Full Stack Developer, React Developer, MERN Stack Developer, Software Trainer, Tech Explorer">
+<img src="assets/other-required-assets/typing.svg" width="900" alt="Full Stack Developer, React Developer, MERN Stack Enthusiast, Software Trainer, Creative Problem Solver">
 
-<img src="assets/divider.svg" width="900" alt="">
+<img src="assets/animated-divider.svg" width="900" alt="">
 
-<img src="assets/header-about.svg" width="900" alt="The soul behind the code">
+<img src="assets/other-required-assets/header-about.svg" width="900" alt="About me">
 
-</div>
+<img src="assets/other-required-assets/about-card.svg" width="900" alt="I'm a passionate Full Stack Developer and Software Trainer who loves transforming ideas into functional digital experiences. I enjoy building modern web applications, exploring new technologies, creating interactive user interfaces, and helping students understand programming through practical learning. Currently exploring AI-powered applications and continuously improving my development skills.">
 
-I'm a passionate Full Stack Developer and Software Trainer who enjoys building modern web applications, exploring emerging technologies, and sharing technical knowledge.
+<img src="assets/animated-divider.svg" width="900" alt="">
 
-I specialize in the MERN stack, frontend development, interactive UI experiences, and scalable application development. I have experience developing real-world projects and training students in software development.
+<img src="assets/other-required-assets/header-skills.svg" width="900" alt="Skills and technologies">
 
-<div align="center">
-
-<img src="assets/about-cards.svg" width="900" alt="Build, Teach, Explore">
-
-<img src="assets/divider.svg" width="900" alt="">
-
-<img src="assets/header-skills.svg" width="900" alt="My Zanpakuto: technical skills">
-
-<img src="assets/skills.svg" width="900" alt="Frontend: HTML5, CSS3, JavaScript ES6+, React.js, Redux Toolkit, Zustand, Tailwind CSS, Bootstrap, Framer Motion. Backend: Node.js, Express.js, REST APIs, JWT Authentication, Socket.IO, Role-Based Access Control. Database: MongoDB, Mongoose, MySQL. Tools: Git, GitHub, Postman, Vercel, Cloudinary, Razorpay.">
+<img src="assets/other-required-assets/skills.svg" width="900" alt="Skills: Frontend, Backend, Database, Tools and Platforms">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,bootstrap,nodejs,express,mongodb,mysql,git,github,postman,vercel&perline=15" alt="Technology icons">
 
-<img src="assets/divider.svg" width="900" alt="">
+<img src="assets/animated-divider.svg" width="900" alt="">
 
-<img src="assets/header-projects.svg" width="900" alt="My battles: featured projects">
+<img src="assets/other-required-assets/header-projects.svg" width="900" alt="Featured projects">
 
 <table>
 <tr><td width="50%" align="center">
-<a href="https://github.com/adithdev-glitch/REPLACE_ME_eonix"><img src="assets/project-1.svg" width="440" alt="Eonix"></a><br>
-<a href="https://github.com/adithdev-glitch/REPLACE_ME_eonix">Repository</a> &nbsp;|&nbsp; <a href="https://REPLACE-ME-LIVE-DEMO-eonix.example">Live demo</a>
+<a href="https://github.com/adithdev-glitch/REPLACE_ME_eonix"><img src="assets/other-required-assets/project-1.svg" width="440" alt="Eonix"></a><br>
+<a href="https://github.com/adithdev-glitch/REPLACE_ME_eonix">GitHub repo</a> &nbsp;|&nbsp; <a href="https://REPLACE-ME-LIVE-DEMO-eonix.example">Live demo</a>
 </td><td width="50%" align="center">
-<a href="https://github.com/adithdev-glitch/REPLACE_ME_u-fashion"><img src="assets/project-2.svg" width="440" alt="U/FASHION"></a><br>
-<a href="https://github.com/adithdev-glitch/REPLACE_ME_u-fashion">Repository</a> &nbsp;|&nbsp; <a href="https://REPLACE-ME-LIVE-DEMO-u-fashion.example">Live demo</a>
+<a href="https://github.com/adithdev-glitch/REPLACE_ME_u-fashion"><img src="assets/other-required-assets/project-2.svg" width="440" alt="U/FASHION"></a><br>
+<a href="https://github.com/adithdev-glitch/REPLACE_ME_u-fashion">GitHub repo</a> &nbsp;|&nbsp; <a href="https://REPLACE-ME-LIVE-DEMO-u-fashion.example">Live demo</a>
 </td></tr>
 <tr><td width="50%" align="center">
-<a href="https://github.com/adithdev-glitch/REPLACE_ME_heychat"><img src="assets/project-3.svg" width="440" alt="HeyChat"></a><br>
-<a href="https://github.com/adithdev-glitch/REPLACE_ME_heychat">Repository</a> &nbsp;|&nbsp; <a href="https://REPLACE-ME-LIVE-DEMO-heychat.example">Live demo</a>
+<a href="https://github.com/adithdev-glitch/REPLACE_ME_heychat"><img src="assets/other-required-assets/project-3.svg" width="440" alt="HeyChat"></a><br>
+<a href="https://github.com/adithdev-glitch/REPLACE_ME_heychat">GitHub repo</a> &nbsp;|&nbsp; <a href="https://REPLACE-ME-LIVE-DEMO-heychat.example">Live demo</a>
 </td><td width="50%" align="center">
-<a href="https://github.com/adithdev-glitch/REPLACE_ME_campusshare"><img src="assets/project-4.svg" width="440" alt="CampusShare"></a><br>
-<a href="https://github.com/adithdev-glitch/REPLACE_ME_campusshare">Repository</a> &nbsp;|&nbsp; <a href="https://REPLACE-ME-LIVE-DEMO-campusshare.example">Live demo</a>
+<a href="https://github.com/adithdev-glitch/REPLACE_ME_campusshare"><img src="assets/other-required-assets/project-4.svg" width="440" alt="CampusShare"></a><br>
+<a href="https://github.com/adithdev-glitch/REPLACE_ME_campusshare">GitHub repo</a> &nbsp;|&nbsp; <a href="https://REPLACE-ME-LIVE-DEMO-campusshare.example">Live demo</a>
 </td></tr>
 <tr><td width="50%" align="center">
-<a href="https://github.com/adithdev-glitch/REPLACE_ME_ai-resume-builder"><img src="assets/project-5.svg" width="440" alt="AI Resume Builder"></a><br>
-<a href="https://github.com/adithdev-glitch/REPLACE_ME_ai-resume-builder">Repository</a> &nbsp;|&nbsp; <a href="https://REPLACE-ME-LIVE-DEMO-ai-resume-builder.example">Live demo</a>
+<a href="https://github.com/adithdev-glitch/REPLACE_ME_ai-resume-builder"><img src="assets/other-required-assets/project-5.svg" width="440" alt="AI Resume Builder"></a><br>
+<a href="https://github.com/adithdev-glitch/REPLACE_ME_ai-resume-builder">GitHub repo</a> &nbsp;|&nbsp; <a href="https://REPLACE-ME-LIVE-DEMO-ai-resume-builder.example">Live demo</a>
 </td><td width="50%" align="center">
-<a href="https://github.com/adithdev-glitch/REPLACE_ME_expense-management"><img src="assets/project-6.svg" width="440" alt="Expense Management"></a><br>
-<a href="https://github.com/adithdev-glitch/REPLACE_ME_expense-management">Repository</a> &nbsp;|&nbsp; <a href="https://REPLACE-ME-LIVE-DEMO-expense-management.example">Live demo</a>
+<a href="https://github.com/adithdev-glitch/REPLACE_ME_expense-management"><img src="assets/other-required-assets/project-6.svg" width="440" alt="Expense Management"></a><br>
+<a href="https://github.com/adithdev-glitch/REPLACE_ME_expense-management">GitHub repo</a> &nbsp;|&nbsp; <a href="https://REPLACE-ME-LIVE-DEMO-expense-management.example">Live demo</a>
 </td></tr>
 </table>
 
-<img src="assets/divider.svg" width="900" alt="">
+<img src="assets/animated-divider.svg" width="900" alt="">
 
-<img src="assets/header-achievements.svg" width="900" alt="Soul Society records: achievements">
+<img src="assets/other-required-assets/header-achievements.svg" width="900" alt="Achievements">
 
-<img src="assets/achievements.svg" width="900" alt="100+ students trained, 6+ projects completed, frontend and full-stack experience, software trainer, mentor">
+<img src="assets/other-required-assets/achievements.svg" width="900" alt="Trained 100+ students, completed 6+ projects, full-stack experience, software trainer, mentoring students in web development">
 
-<img src="assets/divider.svg" width="900" alt="">
+<img src="assets/animated-divider.svg" width="900" alt="">
 
-<img src="assets/header-stats.svg" width="900" alt="My power level: GitHub statistics">
+<img src="assets/other-required-assets/header-stats.svg" width="900" alt="GitHub stats">
 
-<img src="https://github-readme-stats.vercel.app/api?username=adithdev-glitch&show_icons=true&hide_border=false&bg_color=07060d&title_color=a78bfa&text_color=e5e7eb&icon_color=38bdf8&border_color=4c1d95" width="440" alt="GitHub stats">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adithdev-glitch&layout=compact&bg_color=07060d&title_color=a78bfa&text_color=e5e7eb&icon_color=38bdf8&border_color=4c1d95" width="440" alt="Most used languages">
+<img src="https://github-readme-stats.vercel.app/api?username=adithdev-glitch&show_icons=true&bg_color=0a0a1f&title_color=f472b6&text_color=e5e7eb&icon_color=22d3ee&border_color=3b1d6e" width="440" alt="GitHub stats">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adithdev-glitch&layout=compact&bg_color=0a0a1f&title_color=f472b6&text_color=e5e7eb&icon_color=22d3ee&border_color=3b1d6e" width="440" alt="Most used languages">
 
-<img src="https://streak-stats.demolab.com?user=adithdev-glitch&background=07060d&border=4c1d95&ring=e11d48&fire=e11d48&currStreakLabel=a78bfa&sideLabels=a78bfa&currStreakNum=f2f0f7&sideNums=f2f0f7&dates=9ca3af&stroke=4c1d95" width="700" alt="Contribution streak and total contributions">
+<img src="https://streak-stats.demolab.com?user=adithdev-glitch&background=0a0a1f&border=3b1d6e&ring=f472b6&fire=f472b6&currStreakLabel=22d3ee&sideLabels=22d3ee&currStreakNum=f5f3ff&sideNums=f5f3ff&dates=a5a3c4&stroke=3b1d6e" width="700" alt="Contribution streak">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adithdev-glitch&bg_color=07060d&color=a78bfa&line=8b5cf6&point=38bdf8&area=true&area_color=4c1d95&hide_border=true" width="900" alt="Contribution graph">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=adithdev-glitch&bg_color=0a0a1f&color=f472b6&line=a78bfa&point=22d3ee&area=true&area_color=3b1d6e&hide_border=true" width="900" alt="Contribution graph">
 
-<img src="https://github-profile-trophy.vercel.app/?username=adithdev-glitch&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=7" width="900" alt="GitHub trophies">
+<img src="assets/animated-divider.svg" width="900" alt="">
 
-<img src="https://komarev.com/ghpvc/?username=adithdev-glitch&label=Profile%20Views&color=4c1d95&style=for-the-badge" alt="Profile views">
+<img src="assets/other-required-assets/header-terminal.svg" width="900" alt="Developer terminal">
 
-<img src="assets/divider.svg" width="900" alt="">
+<img src="assets/terminal.svg" width="900" alt="Terminal: MERN_STACK LOADED, projects_completed 6+, students_trained 100+, system ONLINE">
 
-<img src="assets/header-terminal.svg" width="900" alt="Soul Reaper terminal">
+<img src="assets/animated-divider.svg" width="900" alt="">
 
-<img src="assets/terminal.svg" width="900" alt="initializing soul_reaper.exe, skills_loaded MERN_STACK, projects_found 6+, status BUILDING_THE_FUTURE, bankai ACTIVATED">
+<img src="assets/other-required-assets/header-contact.svg" width="900" alt="Contact and social">
 
-<img src="assets/divider.svg" width="900" alt="">
+<!-- TODO: replace the three REPLACE_ME values below with your real links -->
+<a href="https://github.com/adithdev-glitch"><img src="assets/other-required-assets/contact-github.svg" width="210" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/REPLACE_ME"><img src="assets/other-required-assets/contact-linkedin.svg" width="210" alt="LinkedIn"></a>
+<a href="mailto:REPLACE_ME@example.com"><img src="assets/other-required-assets/contact-email.svg" width="210" alt="Email"></a>
+<a href="https://REPLACE-ME-PORTFOLIO.example"><img src="assets/other-required-assets/contact-portfolio.svg" width="210" alt="Portfolio"></a>
 
-<img src="assets/footer.svg" width="900" alt="Thanks for visiting my world">
+<img src="https://komarev.com/ghpvc/?username=adithdev-glitch&label=Profile%20Views&color=3b1d6e&style=flat-square" alt="Profile views">
 
-*Every line of code has a story. Every project is another battle won.*
-
-<!-- TODO: replace the two placeholders below with your real LinkedIn URL and email -->
-[GitHub](https://github.com/adithdev-glitch) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/REPLACE_ME) &nbsp;|&nbsp; [Email](mailto:REPLACE_ME@example.com)
+<img src="assets/anime-footer.svg" width="900" alt="See you later. Keep building, keep exploring, keep creating.">
 
 </div>
