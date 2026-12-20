@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500" role="img" aria-label="About Adith: character introduction page">
+<title>About Adith: character introduction page</title>
+<desc>I'm a passionate Full Stack Developer and Software Trainer who enjoys building meaningful digital experiences. I work with modern web technologies, develop full-stack applications, and help students understand programming through practical learning. Currently exploring AI-powered applications and new technologies.</desc>
+
+<defs>
+<pattern id="tone" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="2.5" cy="2.5" r="1" fill="#141414"/></pattern>
+<pattern id="tone2" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="2" cy="2" r="1.25" fill="#141414"/></pattern>
+<pattern id="toneW" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="2.5" cy="2.5" r="0.9" fill="#fbfaf6"/></pattern>
+<pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M3 0V6" stroke="#141414" stroke-width="0.7"/></pattern>
+<linearGradient id="fadeV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<linearGradient id="fadeH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<radialGradient id="fadeR" cx="1" cy="1" r="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+<mask id="mV" maskContentUnits="objectBoundingBox"><rect width="1" height="1" fill="url(#fadeV)"/></mask>
+<mask id="mH" maskContentUnits="objectBoundingBox"><rect width="1" height="1" fill="url(#fadeH)"/></mask>
+<mask id="mR" maskContentUnits="objectBoundingBox"><rect width="1" height="1" fill="url(#fadeR)"/></mask>
+</defs>
+<clipPath id="pc"><polygon points="24,24 330,24 312,476 24,476"/></clipPath>
+<rect width="1000" height="500" fill="#fbfaf6"/>
+<rect x="8" y="8" width="984" height="484" fill="none" stroke="#141414" stroke-width="1.2"/>
+<g clip-path="url(#pc)">
+<rect x="24" y="24" width="306" height="452" fill="#fbfaf6"/>
+<rect x="24" y="24" width="306" height="320" fill="url(#hatch)" mask="url(#mV)" opacity="0.5"/>
+<circle cx="266" cy="96" r="30" fill="#9c2a2a" opacity="0.9"><animate attributeName="opacity" from="0" to="0.9" dur="3s" fill="freeze"/></circle>
+<g transform="translate(30 62) scale(0.78)"><g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="6s" repeatCount="indefinite" additive="sum"/>
+<!-- hoodie -->
+<path d="M20 520 L20 400 C30 338 95 312 150 304 L220 304 C275 312 340 338 350 400 L350 520 Z" fill="#141414"/>
+<path d="M20 520 L20 400 C30 338 95 312 150 304 L220 304 C275 312 340 338 350 400 L350 520 Z" fill="url(#toneW)" opacity="0.5" mask="url(#mH)"/>
+<path d="M150 304 C160 345 175 372 185 400" fill="none" stroke="#fbfaf6" stroke-width="2.4"/>
+<path d="M220 304 C210 345 195 372 185 400" fill="none" stroke="#fbfaf6" stroke-width="2.4"/>
+<path d="M170 336 L166 384 M200 336 L204 384" fill="none" stroke="#fbfaf6" stroke-width="1.8"/>
+<circle cx="166" cy="388" r="3" fill="#fbfaf6"/><circle cx="204" cy="388" r="3" fill="#fbfaf6"/>
+<path d="M62 404 C84 376 108 362 132 358" fill="none" stroke="#fbfaf6" stroke-width="1.6" opacity="0.8"/>
+<path d="M308 404 C286 376 262 362 238 358" fill="none" stroke="#fbfaf6" stroke-width="1.6" opacity="0.8"/>
+<!-- neck -->
+<path d="M160 262 L158 308 C172 324 198 324 212 308 L210 262 Z" fill="#fbfaf6" stroke="#141414" stroke-width="3" stroke-linejoin="round"/>
+<path d="M160 262 C175 294 198 294 210 262 L210 284 C198 304 172 304 160 288 Z" fill="url(#tone)" opacity="0.8"/>
+<!-- hair spikes (sway) -->
+<g>
+<animateTransform attributeName="transform" type="rotate" values="0 190 72;1.8 190 72;0 190 72;-1.4 190 72;0 190 72" dur="7s" repeatCount="indefinite"/>
+<path d="M146 74 L128 26 L176 64 Z" fill="#141414"/>
+<path d="M176 62 L190 12 L216 62 Z" fill="#141414"/>
+<path d="M210 64 L250 26 L244 82 Z" fill="#141414"/>
+</g>
+<!-- hair mass -->
+<path d="M104 205 C88 120 128 62 188 58 C250 58 284 118 268 205 C262 170 252 148 240 134 C226 150 206 150 190 132 C176 150 150 152 134 140 C124 156 112 180 104 205 Z" fill="#141414"/>
+<!-- face -->
+<path d="M118 188 C116 128 146 100 186 100 C228 100 254 130 252 188 C250 232 226 276 186 284 C146 276 120 232 118 188 Z" fill="#fbfaf6" stroke="#141414" stroke-width="3.2" stroke-linejoin="round"/>
+<path d="M252 188 C250 232 226 276 186 284 C214 270 234 236 238 196 Z" fill="url(#tone)" opacity="0.7"/>
+<path d="M134 140 C150 152 176 150 190 134 C206 150 226 150 240 134 L240 152 C226 168 204 166 190 152 C176 166 150 168 134 156 Z" fill="url(#tone)" opacity="0.6"/>
+<!-- hair on top of face line (fringe) -->
+<path d="M104 205 C88 120 128 62 188 58 C250 58 284 118 268 205 C262 170 252 148 240 134 C226 150 206 150 190 132 C176 150 150 152 134 140 C124 156 112 180 104 205 Z" fill="#141414"/>
+<path d="M150 92 C165 78 190 74 214 82" fill="none" stroke="#fbfaf6" stroke-width="2.4" stroke-linecap="round" opacity="0.85"/>
+<path d="M226 100 C236 104 244 112 248 122" fill="none" stroke="#fbfaf6" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+<!-- cheeks -->
+<ellipse cx="146" cy="240" rx="16" ry="7" fill="url(#tone)" opacity="0.55"/>
+<ellipse cx="226" cy="240" rx="16" ry="7" fill="url(#tone)" opacity="0.55"/>
+<!-- brows -->
+<path d="M130 162 C142 154 162 154 176 160" fill="none" stroke="#141414" stroke-width="4" stroke-linecap="round"/>
+<path d="M196 156 C210 148 230 150 242 160" fill="none" stroke="#141414" stroke-width="4" stroke-linecap="round"/>
+<!-- eyes -->
+<g transform="translate(156 196)"><g>
+<animateTransform attributeName="transform" type="scale" values="1 1;1 1;1 0.08;1 1;1 1" keyTimes="0;0.9;0.935;0.97;1" dur="5.5s" repeatCount="indefinite"/>
+<path d="M-17 -2 C-10 -13 10 -13 17 -2" fill="none" stroke="#141414" stroke-width="4.6" stroke-linecap="round"/>
+<ellipse cx="1" cy="3" rx="9" ry="11" fill="#141414"/>
+<ellipse cx="-2" cy="-1" rx="3.2" ry="4" fill="#fbfaf6"/>
+<circle cx="5" cy="7" r="1.6" fill="#fbfaf6"/>
+<path d="M-12 15 C-5 19 5 19 12 15" fill="none" stroke="#141414" stroke-width="1.4" opacity="0.7"/>
+</g></g>
+<g transform="translate(216 196)"><g>
+<animateTransform attributeName="transform" type="scale" values="1 1;1 1;1 0.08;1 1;1 1" keyTimes="0;0.9;0.935;0.97;1" dur="5.5s" repeatCount="indefinite"/>
+<path d="M-17 -2 C-10 -13 10 -13 17 -2" fill="none" stroke="#141414" stroke-width="4.6" stroke-linecap="round"/>
+<ellipse cx="1" cy="3" rx="9" ry="11" fill="#141414"/>
+<ellipse cx="-2" cy="-1" rx="3.2" ry="4" fill="#fbfaf6"/>
+<circle cx="5" cy="7" r="1.6" fill="#fbfaf6"/>
+<path d="M-12 15 C-5 19 5 19 12 15" fill="none" stroke="#141414" stroke-width="1.4" opacity="0.7"/>
+</g></g>
+<!-- glasses -->
+<rect x="128" y="174" width="56" height="44" rx="14" fill="none" stroke="#141414" stroke-width="3"/>
+<rect x="188" y="174" width="56" height="44" rx="14" fill="none" stroke="#141414" stroke-width="3"/>
+<path d="M184 190 Q186 186 188 190 M128 188 L118 186 M244 188 L254 186" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<path d="M136 182 L148 212 M196 182 L208 212" fill="none" stroke="#141414" stroke-width="1" opacity="0.25"/>
+<!-- nose, mouth -->
+<path d="M188 226 L184 238 L192 240" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170 256 C180 264 196 264 206 254 L210 251" fill="none" stroke="#141414" stroke-width="2.8" stroke-linecap="round"/>
+<!-- headphones -->
+<path d="M104 200 C92 24 280 24 268 200" fill="none" stroke="#fbfaf6" stroke-width="15"/>
+<path d="M104 200 C92 24 280 24 268 200" fill="none" stroke="#141414" stroke-width="9"/>
+<ellipse cx="104" cy="214" rx="17" ry="30" fill="#141414" stroke="#fbfaf6" stroke-width="3"/>
+<ellipse cx="268" cy="214" rx="17" ry="30" fill="#141414" stroke="#fbfaf6" stroke-width="3"/>
+<ellipse cx="104" cy="214" rx="8" ry="18" fill="none" stroke="#fbfaf6" stroke-width="1.6"/>
+<ellipse cx="268" cy="214" rx="8" ry="18" fill="none" stroke="#fbfaf6" stroke-width="1.6"/>
+<circle cx="104" cy="214" r="3.2" fill="#9c2a2a"/>
+<circle cx="268" cy="214" r="3.2" fill="#9c2a2a"/>
+</g></g>
+<rect x="24" y="24" width="306" height="452" fill="url(#tone)" opacity="0.09"><animate attributeName="opacity" from="0" to="0.09" dur="5s" fill="freeze"/></rect>
+</g>
+<polygon points="24,24 330,24 312,476 24,476" fill="none" stroke="#141414" stroke-width="3.2"/>
+<text x="46" y="456" font-family="'Courier New',Courier,monospace" font-size="11" letter-spacing="2" fill="#fbfaf6" opacity="0.95">CHARACTER FILE 01</text>
+<text x="380" y="38" font-family="'Courier New',Courier,monospace" font-size="12" letter-spacing="3" fill="#6b6b6b">キャラクター紹介 / PROFILE</text>
+<text x="380" y="70" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="13" fill="#9c2a2a" letter-spacing="2">名前</text>
+<text x="436" y="70" font-family="'Courier New',Courier,monospace" font-size="11" fill="#6b6b6b" letter-spacing="2">NAME</text>
+<text x="540" y="70" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="17" font-weight="700" fill="#141414">Adith TP</text>
+<path d="M380 81 H960" stroke="#141414" stroke-width="0.7" stroke-dasharray="2 4" opacity="0.6"/>
+<text x="380" y="104" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="13" fill="#9c2a2a" letter-spacing="2">職業</text>
+<text x="436" y="104" font-family="'Courier New',Courier,monospace" font-size="11" fill="#6b6b6b" letter-spacing="2">CLASS</text>
+<text x="540" y="104" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="17" font-weight="700" fill="#141414">Full Stack Developer</text>
+<path d="M380 115 H960" stroke="#141414" stroke-width="0.7" stroke-dasharray="2 4" opacity="0.6"/>
+<text x="380" y="138" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="13" fill="#9c2a2a" letter-spacing="2">専門</text>
+<text x="436" y="138" font-family="'Courier New',Courier,monospace" font-size="11" fill="#6b6b6b" letter-spacing="2">SPECIALTY</text>
+<text x="540" y="138" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="17" font-weight="700" fill="#141414">MERN Stack</text>
+<path d="M380 149 H960" stroke="#141414" stroke-width="0.7" stroke-dasharray="2 4" opacity="0.6"/>
+<text x="380" y="172" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="13" fill="#9c2a2a" letter-spacing="2">役割</text>
+<text x="436" y="172" font-family="'Courier New',Courier,monospace" font-size="11" fill="#6b6b6b" letter-spacing="2">ROLE</text>
+<text x="540" y="172" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="17" font-weight="700" fill="#141414">Software Trainer</text>
+<path d="M380 183 H960" stroke="#141414" stroke-width="0.7" stroke-dasharray="2 4" opacity="0.6"/>
+<text x="380" y="206" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="13" fill="#9c2a2a" letter-spacing="2">探求</text>
+<text x="436" y="206" font-family="'Courier New',Courier,monospace" font-size="11" fill="#6b6b6b" letter-spacing="2">NOW</text>
+<text x="540" y="206" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="17" font-weight="700" fill="#141414">Exploring AI-powered applications</text>
+<path d="M380 217 H960" stroke="#141414" stroke-width="0.7" stroke-dasharray="2 4" opacity="0.6"/>
+<path d="M380 244 H960" stroke="#141414" stroke-width="1.2"/>
+<text x="380" y="262" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="16" fill="#222">I'm a passionate Full Stack Developer and Software Trainer</text>
+<text x="380" y="288" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="16" fill="#222">who enjoys building meaningful digital experiences.</text>
+<text x="380" y="326" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="16" fill="#222">I work with modern web technologies, develop full-stack</text>
+<text x="380" y="352" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="16" fill="#222">applications, and help students understand programming</text>
+<text x="380" y="378" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="16" fill="#222">through practical learning.</text>
+<text x="380" y="416" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="16" fill="#222">Currently exploring AI-powered applications and new</text>
+<text x="380" y="442" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="16" fill="#222">technologies.</text>
+
+<g transform="translate(900 380) rotate(6)" opacity="0.88">
+<rect x="0" y="0" width="44" height="51.919999999999995" rx="3" fill="none" stroke="#9c2a2a" stroke-width="3"/>
+<rect x="4" y="4" width="36" height="43.919999999999995" rx="1.5" fill="none" stroke="#9c2a2a" stroke-width="0.9"/>
+<text x="22" y="24.200000000000003" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="18.48" font-weight="700" fill="#9c2a2a" text-anchor="middle">開</text>
+<text x="22" y="46.2" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="18.48" font-weight="700" fill="#9c2a2a" text-anchor="middle">発</text>
+</g>
+</svg>

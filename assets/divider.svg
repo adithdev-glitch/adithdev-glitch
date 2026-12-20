@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 36" width="1000" height="36" role="img" aria-label="Section divider">
+<title>Section divider</title>
+
+<rect width="1000" height="36" fill="#fbfaf6"/>
+<path d="M40 18 H460" stroke="#141414" stroke-width="0.9"/>
+<path d="M540 18 H960" stroke="#141414" stroke-width="0.9"/>
+<circle cx="486" cy="18" r="3" fill="#141414"><animate attributeName="opacity" values="0.25;1;0.25;0.25" keyTimes="0;0.25;0.5;1" dur="3.6s" repeatCount="indefinite"/></circle>
+<circle cx="500" cy="18" r="3.4" fill="#9c2a2a"><animate attributeName="opacity" values="0.25;0.25;1;0.25" keyTimes="0;0.25;0.5;1" dur="3.6s" repeatCount="indefinite"/></circle>
+<circle cx="514" cy="18" r="3" fill="#141414"><animate attributeName="opacity" values="0.25;0.25;0.25;1;0.25" keyTimes="0;0.25;0.5;0.75;1" dur="3.6s" repeatCount="indefinite"/></circle>
+</svg>

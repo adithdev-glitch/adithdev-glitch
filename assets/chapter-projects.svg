@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 96" width="1000" height="96" role="img" aria-label="第四話 — Featured Projects">
+<title>第四話 — Featured Projects</title>
+
+<rect width="1000" height="96" fill="#fbfaf6"/>
+<text x="40" y="28" font-family="'Courier New',Courier,monospace" font-size="13" letter-spacing="4" fill="#9c2a2a">第四話</text>
+<text x="40" y="70" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="38" font-weight="700" fill="#141414">Featured Projects</text>
+<text x="960" y="68" font-family="Georgia,'Times New Roman','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP','Noto Serif CJK JP',serif" font-size="22" letter-spacing="6" fill="#6b6b6b" text-anchor="end" opacity="1"><animate attributeName="opacity" from="0" to="1" dur="2s" fill="freeze"/>作品</text>
+<path d="M40 84 H960" stroke="#141414" stroke-width="1.2" stroke-dasharray="920"><animate attributeName="stroke-dashoffset" from="920" to="0" dur="2.4s" fill="freeze"/></path>
+<path d="M40 84 H92" stroke="#9c2a2a" stroke-width="3"/>
+</svg>
